@@ -17,5 +17,4 @@ My focus is **verifiable systems engineering**: clear specifications, honest rep
 
 ---
 
-<!-- Replace with your real LinkedIn & email before pushing to github.com/srir84/srir84 -->
 [LinkedIn](https://www.linkedin.com/in/sri-r-9a1762261/) · [Email](mailto:srondla84@gmail.com)
